@@ -372,7 +372,7 @@ function showDesktop(){
   <div class="px-line" style="margin-top:14px;"></div>
   <div style="text-align:center;padding:12px 10px 0;">
     <div style="font-size:9px;color:var(--yel);margin-bottom:6px;">▲ 点击微信图标开始游戏 ▲</div>
-    <div style="font-size:8px;color:var(--dim);line-height:1.8;">帮王宇换回嘉然大头！<br>达到 60 分即可通关</div>
+    <div style="font-size:8px;color:var(--dim);line-height:1.8;">帮王宇换回嘉然大头！<br>达到 75 分即可通关</div>
   </div>
 </div>`;
 }
@@ -444,14 +444,14 @@ function showEnding(){
   if(score>=100){
     title='★ TRUE END ★'; sub='完美通关！串味满级！';
     avatarSrc=IMG_JIARAN; avatarBorder='var(--pnk)'; avatarLabel='嘉然大头 ✓ 已换回';
-  } else if(score>=60){
+  } else if(score>=75){
     title='✓ GOOD END'; sub='成功换回嘉然大头！';
     avatarSrc=IMG_JIARAN; avatarBorder='var(--grn)'; avatarLabel='嘉然大头 ✓ 已换回';
   } else {
     title='✗ BAD END'; sub='王宇：大家忘了这件事吧...';
     avatarSrc=IMG_COSTU; avatarBorder='var(--dim)'; avatarLabel='王宇头像：依然如故...';
   }
-  if(score>=60){
+  if(score>=75){
     body=`<p>王宇最终换回了嘉然大头！</p>
 <p>群友们欢呼雀跃，熟悉的味道回来了。</p>
 <p>王宇私聊你：<span class="hi">"谢了，这段时间挺有意思的哈哈"</span></p>
